@@ -11,3 +11,14 @@
 
 ## 📦 Installation
 1. Download or clone this repo:
+
+2. Copy the `rtl-injector` folder into:
+
+3. Restart Obsidian and enable the plugin.
+
+## 🧠 Author
+Created by **Reza**  
+Special thanks to ChatGPT (for code & style refinements)
+
+## 📜 License
+MIT License
