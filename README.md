@@ -18,7 +18,6 @@
 
 ## 🧠 Author
 Created by **Reza**  
-Special thanks to ChatGPT (for code & style refinements)
 
 ## 📜 License
 MIT License
