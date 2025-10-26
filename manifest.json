@@ -1,0 +1,10 @@
+{
+  "id": "rtl-injector",
+  "name": "Auto RTL Injector",
+  "version": "3.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "پشتیبانی خودکار RTL برای متن و هدینگ‌ها — جدول‌ها به‌طور کامل نادیده گرفته می‌شوند.",
+  "author": "Reza",
+  "authorUrl": "https://github.com/your-username",
+  "isDesktopOnly": false
+}

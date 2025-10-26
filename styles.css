@@ -1,0 +1,127 @@
+
+/* === Auto RTL Injector - Styles (Optimized for Obsidian Default Theme) === */
+
+/* --- رنگ هدینگ‌ها در ویرایشگر (Editor) --- */
+.cm-header-1 { color: #f37b84 !important; }
+.cm-header-2 { color: #ffd98c !important; }
+.cm-header-3 { color: #9ff369 !important; }
+.cm-header-4 { color: #59d5c4 !important; }
+.cm-header-5 { color: #2a8aff !important; }
+.cm-header-6 { color: #b99aff !important; }
+
+/* --- رنگ هدینگ‌ها در پیش‌نمایش (Preview) --- */
+.markdown-preview-view h1 { color: #f37b84 !important; }
+.markdown-preview-view h2 { color: #ffd98c !important; }
+.markdown-preview-view h3 { color: #9ff369 !important; }
+.markdown-preview-view h4 { color: #59d5c4 !important; }
+.markdown-preview-view h5 { color: #2a8aff !important; }
+.markdown-preview-view h6 { color: #b99aff !important; }
+
+/* --- تنظیم فونت مناسب فارسی برای تم پیش‌فرض --- */
+body {
+  font-family: "Vazirmatn", "Vazir", "IRANSans", sans-serif;
+}
+
+/* --- تنظیم جهت کلی --- */
+.markdown-preview-view {
+  direction: ltr;
+}
+
+/* --- متون عمومی --- */
+.markdown-preview-view p,
+.markdown-preview-view li,
+.markdown-preview-view blockquote,
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6 {
+  unicode-bidi: plaintext;
+  text-align: start;
+  line-height: 1.8;
+}
+
+/* --- کد و پریفرمت --- */
+.markdown-preview-view pre,
+.markdown-preview-view code {
+  unicode-bidi: isolate;
+  direction: ltr;
+  text-align: left;
+  font-family: monospace;
+}
+
+/* --- Headingهای فارسی راست‌چین شوند --- */
+.markdown-preview-view h1:dir(rtl),
+.markdown-preview-view h2:dir(rtl),
+.markdown-preview-view h3:dir(rtl),
+.markdown-preview-view h4:dir(rtl),
+.markdown-preview-view h5:dir(rtl),
+.markdown-preview-view h6:dir(rtl) {
+  text-align: right !important;
+}
+
+/* --- جدول‌ها با پشتیبانی هوشمند از RTL --- */
+.markdown-preview-view table {
+  border-collapse: collapse;
+  margin: 1em 0;
+  width: 100%;
+  direction: rtl;
+}
+
+.markdown-preview-view tr {
+  display: flex;
+  flex-direction: row-reverse;
+  border-bottom: 1px solid var(--table-border-color, #ccc);
+  margin-bottom: 2px;
+}
+
+.markdown-preview-view th,
+.markdown-preview-view td {
+  flex: 1;
+  padding: 0.4em 0.6em;
+  border-left: 1px solid var(--table-border-color, #ccc);
+  unicode-bidi: plaintext;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  white-space: pre-wrap;
+  vertical-align: middle;
+}
+
+.markdown-preview-view tr > *:last-child {
+  border-left: none;
+}
+
+.markdown-preview-view th {
+  background-color: var(--background-secondary, #f4f4f4);
+  font-weight: bold;
+}
+
+.markdown-preview-view th:dir(rtl),
+.markdown-preview-view td:dir(rtl) {
+  direction: rtl !important;
+  text-align: right !important;
+}
+
+.markdown-preview-view th:dir(ltr),
+.markdown-preview-view td:dir(ltr) {
+  direction: ltr !important;
+  text-align: left !important;
+}
+
+.markdown-preview-view tr:hover {
+  background-color: var(--background-secondary-alt, #f7f7f7);
+}
+
+/* --- حالت تاریک --- */
+.theme-dark .markdown-preview-view th {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.theme-dark .markdown-preview-view td {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.theme-dark a {
+  color: #6cb9ff !important;
+}
